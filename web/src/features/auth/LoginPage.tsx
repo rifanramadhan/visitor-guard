@@ -19,9 +19,9 @@ export function LoginPage() {
       <section className="login-grid hidden flex-col justify-between bg-navy-soft p-16 lg:flex">
         <Brand />
         <div>
-          <p className="text-4xl font-bold text-white">Keamanan tamu, tercatat digital.</p>
+          <p className="text-4xl font-bold text-white">Digitalisasi Pencatatan Tamu PT PLN Icon Plus</p>
           <p className="mt-4 max-w-md text-base text-nav-text">
-            Sistem manajemen pengunjung dan kontrol akses data center.
+            Ekstraksi Identitas Otomatis Berbasis CCA & OCR
           </p>
         </div>
         <span />
