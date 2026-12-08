@@ -7,7 +7,7 @@ export function Brand() {
         <Shield size={20} strokeWidth={1.75} aria-hidden />
       </span>
       <div>
-        <p className="text-base font-bold text-white">Visitor Guard</p>
+        <p className="text-base font-bold text-white">SmartID+</p>
         <p className="text-xs text-nav-text">Buku Tamu Data Center</p>
       </div>
     </div>

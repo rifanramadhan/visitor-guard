@@ -1,6 +1,6 @@
 module visitor-guard
 
-go 1.23.6
+go 1.27.4
 
 require (
 	golang.org/x/crypto v0.41.0
